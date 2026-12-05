@@ -1,5 +1,8 @@
 # Dra Thal Gyur
 
+> [!IMPORTANT]
+> **This work now lives in Kanava.** Active English editing and review happen only in the [Kanava project “Dra Thal Gyur”](https://translate.padma.io/?project=project_fbbf6bb4a5464d57b7a1da4a537ea0c9&edition=edition_3fbb3b9ec666422e8d342a44cfa157ec&view=editor) (project `project_fbbf6bb4a5464d57b7a1da4a537ea0c9`, edition `edition_3fbb3b9ec666422e8d342a44cfa157ec`). It was imported on 5 October 2026 from commit [`5479e972`](https://github.com/Lotus-King-Translation/Dra-Thal-Gyur/tree/5479e9727f16d4bd0c2a593e29ce4373f0a6494a) of this repository (import receipt `completed_dd4f8ea45eee3266ee59e9143ea16ee1a9921787842f42843af03cfbdee673c9`). This repository stays as the research archive and pre-migration history; please don't edit the English here.
+
 Working repository for a Tibetan–English translation of the **Dra Thal Gyur root tantra**, supported by Vimalamitra's commentary in [The-Great-Commentary](https://github.com/Lotus-King-Translation/The-Great-Commentary).
 
 **Active source: Adzom, BDRC W1KG11703, volume 1.** The scan governs readings; the cleaned Adzom e-text is an aid awaiting project proofreading. The working translation and its current coverage are recorded in [translations/](translations/README.md).
